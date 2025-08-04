@@ -1,0 +1,18 @@
+{
+	// "explorer.fileNesting.patterns": {
+	// 	"package.json": "package-lock.json",
+	// 	"*.ts": "$(capture).*.ts",
+	// 	"vite.config.ts": "vitest.config.ts"
+	// },
+	// "editor.formatOnSave": true,
+	// "editor.defaultFormatter": "biomejs.biome",
+	// "[typescript]": {
+	// 	"editor.defaultFormatter": "biomejs.biome"
+	// },
+	// "[jsonc]": {
+	// 	"editor.defaultFormatter": "biomejs.biome"
+	// },
+	// "[typescriptreact]": {
+	// 	"editor.defaultFormatter": "biomejs.biome"
+	// }
+}
